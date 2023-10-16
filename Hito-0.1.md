@@ -28,11 +28,11 @@ La Gestión del grupo: Cada uno de los integrantes del proyecto tiene sus roles 
 La Gestión de los conflictos: Se solucionarán dentro de las reuniones organizadas, exponiendo los puntos de vista y buscando una posible solución que agrade a todo el mundo y sea justa.
 
 ## Herramientas a utilizar
--Java17/21
--SpringFramework6
--Vaadin24
--Discord
--Eclipse
+- Java17/21
+- SpringFramework6
+- Vaadin24
+- Discord
+- Eclipse
 
 ## Rúbrica de evaluación
 https://docs.google.com/spreadsheets/d/1VQGEs_qNf-XY2jb1XwjVrr3ApGdyAUA6_ahjDb5SOhA

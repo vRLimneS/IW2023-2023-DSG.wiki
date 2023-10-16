@@ -1,2 +1,0 @@
-# Planificación
-## Roles asignados

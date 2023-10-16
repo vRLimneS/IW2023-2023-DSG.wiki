@@ -7,7 +7,16 @@
 - Diego Buzón Pérez
 
 ## Roles del proyecto
-- 
+- Scrum Master -> Samuel
+- Product owner -> Samuel
+- Arquitecto software -> Diego
+- Analista -> Gonzalo
+- Diseñador de interfaz -> Samuel
+- Programador -> Diego
+- Tester -> Gonzalo
+- Administrador de sistemas -> Diego
+
+
 
 ## Rúbrica de evaluación
 https://docs.google.com/spreadsheets/d/1VQGEs_qNf-XY2jb1XwjVrr3ApGdyAUA6_ahjDb5SOhA

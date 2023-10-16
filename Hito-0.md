@@ -34,6 +34,7 @@ Cuando el código esta subido a github por la persona que lo ha diseñado, este 
 - Eclipse
 - Github
 - Discord
+- Mermaid
 
 ## Rúbrica de evaluación
 https://docs.google.com/spreadsheets/d/1VQGEs_qNf-XY2jb1XwjVrr3ApGdyAUA6_ahjDb5SOhA

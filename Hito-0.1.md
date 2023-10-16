@@ -24,8 +24,8 @@
 Cuando el código esta subido a github por la persona que lo ha diseñado, este es revisado por el Tester y los demás compañeros, y esta incluido en la Documentación del Proyecto.
 
 ## Gestión del trabajo en grupo y posibles conflictos
-La Gestión del grupo: Cada uno de los integrantes del proyecto tiene sus roles a pesar de esto, todos colaboramos en cada rol.
-La Gestión de los conflictos: Se solucionarán dentro de las reuniones organizadas, exponiendo los puntos de vista y buscando una posible solución que agrade a todo el mundo y sea justa.
+- Gestión del grupo: Cada uno de los integrantes del proyecto tiene sus roles a pesar de esto, todos colaboramos en cada rol.
+- Gestión de los conflictos: Se solucionarán dentro de las reuniones organizadas, exponiendo los puntos de vista y buscando una posible solución que agrade a todo el mundo y sea justa.
 
 ## Herramientas a utilizar
 - Java17/21

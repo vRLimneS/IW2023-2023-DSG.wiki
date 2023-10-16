@@ -31,8 +31,9 @@ La Gestión de los conflictos: Se solucionarán dentro de las reuniones organiza
 - Java17/21
 - SpringFramework6
 - Vaadin24
-- Discord
 - Eclipse
+- Github
+- Discord
 
 ## Rúbrica de evaluación
 https://docs.google.com/spreadsheets/d/1VQGEs_qNf-XY2jb1XwjVrr3ApGdyAUA6_ahjDb5SOhA

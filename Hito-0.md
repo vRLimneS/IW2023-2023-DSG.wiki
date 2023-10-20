@@ -43,6 +43,7 @@ https://docs.google.com/spreadsheets/d/1VQGEs_qNf-XY2jb1XwjVrr3ApGdyAUA6_ahjDb5S
  
 ## Diagrama de Casos de Usos
 @startuml
+
 !include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Context.puml
 
 ' <<<<< this section could be stored in a separate file and reused in all other diagrams too

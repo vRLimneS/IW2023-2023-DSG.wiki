@@ -54,7 +54,3 @@ erDiagram
     ORDER ||--|{ LINE-ITEM : contains
     CUSTOMER }|..|{ DELIVERY-ADDRESS : uses
 ```
-
-
-## Boceto interfaz gráfica
-

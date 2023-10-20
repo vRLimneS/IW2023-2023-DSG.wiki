@@ -42,15 +42,11 @@ https://docs.google.com/spreadsheets/d/1VQGEs_qNf-XY2jb1XwjVrr3ApGdyAUA6_ahjDb5S
 
  
 ## Diagrama de Casos de Usos
-```mermaid
+@startuml
 
 :First Actor:
 :Another\nactor: as Men2
 actor Men3
 actor :Last actor: as Men4
 
-erDiagram
-    CUSTOMER ||--o{ ORDER : places
-    ORDER ||--|{ LINE-ITEM : contains
-    CUSTOMER }|..|{ DELIVERY-ADDRESS : uses
-```
+@enduml

@@ -42,6 +42,7 @@ https://docs.google.com/spreadsheets/d/1VQGEs_qNf-XY2jb1XwjVrr3ApGdyAUA6_ahjDb5S
 
  
 ## Diagrama de Casos de Usos
+```
 @startuml
 
 :First Actor:
@@ -50,3 +51,4 @@ actor Men3
 actor :Last actor: as Men4
 
 @enduml
+```

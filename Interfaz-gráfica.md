@@ -3,4 +3,4 @@
 
 ![Captura 2023-10-20 a las 17 38 54](https://github.com/vRLimneS/IW2023-2023-DSG/assets/85122733/88622d43-be2c-4e1a-91b9-2395d772b4b7)
 
-![Captura 2023-10-20 a las 17 38 58](https://github.com/vRLimneS/IW2023-2023-DSG/assets/85122733/b50e944a-d4e2-4add-8e44-e34230951f30)
+![Captura 2023-10-20 a las 17 45 11](https://github.com/vRLimneS/IW2023-2023-DSG/assets/85122733/4103d016-99f9-40b4-b30d-daec1054b8ff)

@@ -42,8 +42,9 @@ https://docs.google.com/spreadsheets/d/1VQGEs_qNf-XY2jb1XwjVrr3ApGdyAUA6_ahjDb5S
 
  
 ## Diagrama de Casos de Usos
-
+```
 erDiagram
     CUSTOMER ||--o{ ORDER : places
     ORDER ||--|{ LINE-ITEM : contains
     CUSTOMER }|..|{ DELIVERY-ADDRESS : uses
+´´´

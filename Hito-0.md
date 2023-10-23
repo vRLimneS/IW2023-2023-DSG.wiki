@@ -42,3 +42,5 @@ https://docs.google.com/spreadsheets/d/1VQGEs_qNf-XY2jb1XwjVrr3ApGdyAUA6_ahjDb5S
 
  
 ## Diagrama de Casos de Usos
+![image](https://github.com/vRLimneS/IW2023-2023-DSG/assets/116352526/d1760044-8f7e-40c9-9519-616b2c2779ce)
+

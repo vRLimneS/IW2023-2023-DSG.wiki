@@ -5,8 +5,7 @@
 
 ![Captura 2023-10-20 a las 17 45 11](https://github.com/vRLimneS/IW2023-2023-DSG/assets/85122733/4103d016-99f9-40b4-b30d-daec1054b8ff)
 
-
-##Segundo Boceto
+## Segundo Boceto
 ![IMG_0078](https://github.com/vRLimneS/IW2023-2023-DSG/assets/85122733/43b660b8-c2f4-42a5-942a-a25fe4178aa3)
 ![IMG_0079](https://github.com/vRLimneS/IW2023-2023-DSG/assets/85122733/76cebb18-95d3-4fc9-8e4d-4365f98f8874)
 ![IMG_0080](https://github.com/vRLimneS/IW2023-2023-DSG/assets/85122733/510d8871-3bef-4241-8327-a0c004ed12e3)

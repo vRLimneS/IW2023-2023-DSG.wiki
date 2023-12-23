@@ -4,17 +4,16 @@
 ## Integrantes del equipo
 - Samuel Limones Cruz
 - Gonzalo Barba Rodríguez
-- Diego Buzón Pérez
 
 ## Roles del proyecto
 - Scrum Master -> Samuel
 - Product owner -> Samuel
-- Arquitecto software -> Diego
+- Arquitecto software -> Gonzalo
 - Analista -> Gonzalo
 - Diseñador de interfaz -> Samuel
-- Programador -> Diego
+- Programador -> Samuel
 - Tester -> Gonzalo
-- Administrador de sistemas -> Diego
+- Administrador de sistemas -> Gonzalo
 
 ## Periodicidad y ubicación de reuniones
 - Presenciales los jueves en la hora de clase.

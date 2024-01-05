@@ -45,6 +45,6 @@ https://docs.google.com/spreadsheets/d/1VQGEs_qNf-XY2jb1XwjVrr3ApGdyAUA6_ahjDb5S
 
 
 ## Diagrama de UML
-![image](https://github.com/vRLimneS/IW2023-2023-DSG/assets/116352526/7c5c162e-d68b-4e4e-b3e8-ce71c126e4be)
+![image](https://github.com/vRLimneS/IW2023-2023-DSG/assets/116352526/b3995da7-5e62-4261-939e-84d4275bdb52)
 
 

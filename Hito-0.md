@@ -41,7 +41,11 @@ https://docs.google.com/spreadsheets/d/1VQGEs_qNf-XY2jb1XwjVrr3ApGdyAUA6_ahjDb5S
 
  
 ## Diagrama de Casos de Usos
-![image](https://github.com/vRLimneS/IW2023-2023-DSG/assets/116352526/d6f112fa-c22f-4d19-9816-a36c161c95cb)
+![image](https://github.com/vRLimneS/IW2023-2023-DSG/assets/116352526/c605ba7d-e09c-4172-b179-cf8ed8e7f731)
+![image](https://github.com/vRLimneS/IW2023-2023-DSG/assets/116352526/a776b76d-8294-4aee-ba37-2cd0d796d1a1)
+![image](https://github.com/vRLimneS/IW2023-2023-DSG/assets/116352526/9abe0e63-91e8-4e0a-8f08-248eea421ac5)
+![image](https://github.com/vRLimneS/IW2023-2023-DSG/assets/116352526/efc6f846-4a4a-475c-b60c-93eb8e893621)
+
 
 
 ## Diagrama de UML

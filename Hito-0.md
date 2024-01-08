@@ -44,7 +44,7 @@ https://docs.google.com/spreadsheets/d/1VQGEs_qNf-XY2jb1XwjVrr3ApGdyAUA6_ahjDb5S
 ![image](https://github.com/vRLimneS/IW2023-2023-DSG/assets/116352526/c605ba7d-e09c-4172-b179-cf8ed8e7f731)
 ![image](https://github.com/vRLimneS/IW2023-2023-DSG/assets/116352526/a776b76d-8294-4aee-ba37-2cd0d796d1a1)
 ![image](https://github.com/vRLimneS/IW2023-2023-DSG/assets/116352526/9abe0e63-91e8-4e0a-8f08-248eea421ac5)
-![image](https://github.com/vRLimneS/IW2023-2023-DSG/assets/116352526/efc6f846-4a4a-475c-b60c-93eb8e893621)
+![image](https://github.com/vRLimneS/IW2023-2023-DSG/assets/116352526/40dc0a46-2f79-4604-8047-1ec5e3475004)
 
 
 
